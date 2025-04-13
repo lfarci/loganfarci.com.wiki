@@ -4,7 +4,8 @@ The `initialize_environment.sh` script is designed to automate the setup of a Gi
 ## Prerequisites
 - Azure CLI installed and authenticated (`az login`).
 - GitHub CLI (`gh`) installed and authenticated (`gh auth login`).
-- [`jq`](https://jqlang.org/download/)
+- [`jq`](https://jqlang.org/download/).
+- Azure roles: `Contributor` and `User Access Administrator`.
 
 ## Usage
 1. Clone the GitHub repository on your workstation
@@ -27,6 +28,20 @@ The `initialize_environment.sh` script is designed to automate the setup of a Gi
    ```bash
    scripts/initialize_environment.sh --environment Production
    ```
+
+## Postconditions
+### Entra ID
+The script creates an app registration and the associated service principal named using the following pattern `gha-<lowercase environment>-sp`. The service principal is created with the `Contributor` on the subscription level and the `Key Vault Secrets Officer` role on the Key Vault scope.
+ 
+### Azure
+A management resource group and a Key Vault are created.
+
+### GitHub
+A new environment is created in the GitHub repository, it's named after the environment given by the operator. The following secrets are created in the environment:
+- `AZURE_CLIENT_ID`
+- `AZURE_SUBSCRIPTION_ID`
+- `AZURE_TENANT_ID`
+- `AZURE_KEY_VAULT_NAME`
 
 # Create a Key Vault 
 
