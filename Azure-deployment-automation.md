@@ -1,5 +1,7 @@
 # Service principal
-
+- jq
+- az
+- gh
 
 # Create a Key Vault 
 
