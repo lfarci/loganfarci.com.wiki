@@ -1,3 +1,6 @@
+# About
+The idea is to store a minimal amount of secrets in a GitHub environment. Main reason is they can only be created manually, this goes against my goal to automate as much as possible. I will only store the necessary to connect using OpenID Connect (tenant ID, subscription ID, client ID) and the key vault name (so I can write and read other secrets from workflows).
+
 # Initialize a new environment
 The `initialize_environment.sh` script is designed to automate the setup of a GitHub repository environment to be used from GitHub Actions. It ensures that the necessary service principal is created and it write necessary GitHub secrets are saved in the environment to enable secure and seamless CI/CD workflows.
 
