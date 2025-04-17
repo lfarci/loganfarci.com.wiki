@@ -61,7 +61,9 @@ Provide a clear, detailed, and actionable plan for the structure, layout, and co
 - Call to explore more details related to my profile or to contact me
 
 ### Content
-I'm a Passionate and results-driven Software Engineer specializing in Microsoft technologies, with a focus on C#, .NET, Visual Studio, and Azure. With three years of hands-on experience in the public, banking, and energy sectors in Belgium, I've demonstrated expertise in crafting robust solutions and driving digital innovation.
+I'm a passionate and results-driven Software Engineer specializing in Microsoft technologies, with a focus on C#, .NET, Visual Studio, and Azure. With over three years of hands-on experience in the public, banking, and energy sectors across Belgium, I design and build robust, scalable solutions that drive digital transformation.
+
+## Interests
 
 ## Experience
 
