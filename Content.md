@@ -1,3 +1,6 @@
+# Layout
+![image](https://github.com/user-attachments/assets/a6fc56ee-73e9-4262-9f74-5b09d06a0626)
+
 # Home page
 
 ## Introduction
