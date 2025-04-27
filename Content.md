@@ -1,5 +1,9 @@
 # Layout
+## Wireframe 1
 ![image](https://github.com/user-attachments/assets/a6fc56ee-73e9-4262-9f74-5b09d06a0626)
+
+## Wireframe 2
+![image](https://github.com/user-attachments/assets/eaaffb30-5989-424b-b188-4fa4eaf9e5b0)
 
 # Home page
 
