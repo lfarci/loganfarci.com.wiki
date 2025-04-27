@@ -1,3 +1,19 @@
+# Home page
+
+## Introduction
+### Intentions
+- Short and catchy description of my profile.
+- Call to explore more details related to my profile or to contact me
+
+### Content
+I'm a passionate and results-driven Software Engineer specializing in Microsoft technologies, with a focus on C#, .NET, Visual Studio, and Azure. With over three years of hands-on experience in the public, banking, and energy sectors across Belgium, I design and build robust, scalable solutions that drive digital transformation.
+
+## Interests
+
+## Experience
+
+## Credentials
+
 # Prompt
 I want to use LLM's to the best to get some guidance on the content, here is the prompt I initially used.
 
@@ -52,19 +68,3 @@ Provide a clear, detailed, and actionable plan for the structure, layout, and co
 3. Provide examples of text and design elements for each section.
 4. Suggest SEO-friendly practices, including headings, keywords, and meta descriptions.
 ```
-
-# Home page
-
-## Introduction
-### Intentions
-- Short and catchy description of my profile.
-- Call to explore more details related to my profile or to contact me
-
-### Content
-I'm a passionate and results-driven Software Engineer specializing in Microsoft technologies, with a focus on C#, .NET, Visual Studio, and Azure. With over three years of hands-on experience in the public, banking, and energy sectors across Belgium, I design and build robust, scalable solutions that drive digital transformation.
-
-## Interests
-
-## Experience
-
-## Credentials
